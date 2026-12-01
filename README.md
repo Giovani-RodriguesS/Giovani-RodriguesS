@@ -1,29 +1,22 @@
 
 ## Um pouco sobre mim
 
-Sou um profissional interessado em **Cloud Computing** e **DevOps**. Atualmente atuo como **DevOps** numa equipe de Engenharia de Dados e minhas tarefas incluem:
+Atualmente atuo como **DevOps** focado na sustentação, escalabilidade e segurança de ambientes em **Kubernetes** e nuvem:
 
-- 🐍 Desenvolvimento de **scripts de automação com Python**
-- ⚙️ Criação e manutenção de **pipelines CI/CD** na **Google Cloud Platform (GCP)**
-- ☁️ Gerenciamento e provisionamento de recursos com **Terraform**
-- 📊 Monitoramento, observabilidade e logging de ambientes produtivos
-
-Além disso, tenho **experiência prática em desenvolvimento backend** e conhecimentos que adquiri na faculdade, como:
-
-- **Programação de API, com Python, Golang e Asp.Net**
-- **Serviços de mensageria**, como **Amazon SQS**
-- **Arquitetura orientada a eventos** e **microserviços**
-- **Design Patterns**
+- ☸️ **Sustentação & Kubernetes:** Troubleshooting de incidentes, debug de implantações, migração entre clusters, otimização de recursos e aprimoramento de segurança.
+- ☁️ **Infraestrutura como Código (IaC):** Provisionamento e gerenciamento de recursos em nuvem utilizando **Terraform** e stacks open-source.
+- ⚙️ **CI/CD & GitOps:** Criação e manutenção de pipelines de entrega contínua e fluxos com **ArgoCD**.
+- 📊 **Observabilidade:** Monitoramento, métricas e logging de ambientes produtivos.
 
 ---
 
 ### 🛠️ Ferramentas & Tecnologias
 
-- **Cloud:** Google Cloud Platform (GCP), Amazon Web Services (AWS)
-- **Infraestrutura como Código:** Terraform e CloudFormation
-- **Containers & Orquestração:** Docker e Kubernetes
+- **Cloud:** Google Cloud Platform (GCP), Amazon Web Services (AWS) e Oracle Cloud Infrastructure (OCI)
+- **Infraestrutura como Código:** Terraform
+- **Containers & Orquestração:** Kubernetes
 - **GitOps:** ArgoCD
-- **CI/CD:** GitHub Actions, Cloud Build (GCP) e 
+- **CI/CD:** GitHub Actions, Cloud Build (GCP) e GitLab CI
 - **Monitoramento & Logs:** Grafana, Prometheus, Cloud Monitoring e Logging
 - **Mensageria:** Amazon SQS, Pub/Sub
 - **Linguagens de Programação:** Python e Golang
